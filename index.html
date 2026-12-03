@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali Amr CV</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: classic one-page CV sheet, centered name, black section headings with full-width rules; black on white by design */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --sheet: #ffffff;
+  --fg: #1a1a1a;
+  --strong: #000000;
+  --muted: #555555;
+  --navy: #000000;
+  --rule: #000000;
+  --link: #000000;
+  --font: Arial, "Helvetica Neue", Helvetica, "Liberation Sans", sans-serif;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.4;
+  padding-block: 24px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.sheet {
+  background: var(--sheet);
+  max-width: 860px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 48px) clamp(18px, 5vw, 52px) clamp(28px, 5vw, 56px);
+  border: 1px solid #d0d0d0;
+}
+header { text-align: center; padding-bottom: 14px; border-bottom: 3px solid var(--rule); }
+h1 { margin: 0; font-size: clamp(2rem, 7vw, 2.6rem); line-height: 1.1; font-weight: 700; color: var(--navy); }
+.contact { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 2px 0; font-size: 0.85rem; color: var(--muted); }
+.contact li { padding: 0 11px; border-left: 1px solid var(--muted); min-width: 0; overflow-wrap: anywhere; }
+.contact li:first-child { border-left: 0; }
+a { color: var(--link); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+section { margin-top: 14px; }
+h2 {
+  margin: 0 0 7px;
+  padding-bottom: 2px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--navy);
+  border-bottom: 1.5px solid var(--rule);
+}
+p { margin: 0; }
+.line { margin: 0 0 2px; }
+.line b { color: var(--strong); }
+.sep { color: var(--muted); padding: 0 6px; }
+.org { color: var(--navy); }
+.date { font-style: italic; }
+ul { margin: 2px 0 0; padding-left: 1.7rem; }
+li { margin-bottom: 1px; }
+.sub { font-weight: 700; color: var(--strong); margin-top: 2px; }
+.comp { text-align: center; }
+.comp span { white-space: nowrap; }
+.comp i { font-style: normal; padding: 0 8px; }
+</style>
+
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <h1>Ali Amr</h1>
+    <ul class="contact">
+      <li>Egypt</li>
+      <li>01008488791</li>
+      <li><a href="mailto:aliamrfekry2005@gmail.com">aliamrfekry2005@gmail.com</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/ali-amr37" rel="noopener">www.linkedin.com/in/ali-amr37</a></li>
+    </ul>
+  </header>
+
+  <section>
+    <h2>Profile Summary</h2>
+    <p>Motivated Cyber Security undergraduate at the Egyptian Russian University with a strong foundation in penetration testing, network security, and vulnerability assessment. Proven ability to apply hands-on skills through dedicated practice on TryHackMe and PortSwigger Web Security Academy. Trained at Open Tekware on Data Loss Prevention (DLP) and Data Security Posture Management (DSPM). Seeking a summer internship to translate academic knowledge and self-driven lab experience into real-world industry impact.</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <p class="line"><b>B.Sc. in Artificial Intelligence — Cyber Security</b><span class="sep">|</span><span class="org">Egyptian Russian University (ERU)</span><span class="sep">|</span><span class="date">2023 – 2027</span></p>
+    <ul>
+      <li>Pursuing a degree specializing in Cyber Security within the Faculty of Artificial Intelligence.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <p class="line"><b>Networking:</b> Networking Fundamentals, CCNA, TCP/IP, Routing &amp; Switching, Network Troubleshooting</p>
+    <p class="line"><b>Security Tools:</b> Kali Linux, Nmap, Burp Suite</p>
+    <p class="line"><b>Data Security:</b> Data Loss Prevention (DLP), Data Security Posture Management (DSPM), Active Directory, LDAP</p>
+    <p class="line"><b>Operating Systems:</b> Linux Fundamentals, Windows Administration</p>
+    <p class="line"><b>Web Security:</b> Web Application Security, Vulnerability Assessment, SQL Injection, XSS, Authentication Flaws, Access Control</p>
+    <p class="line"><b>Programming:</b> SQL, Java, C++</p>
+    <p class="line"><b>Fundamentals:</b> Operating Systems, Database Fundamentals</p>
+  </section>
+
+  <section>
+    <h2>Cybersecurity Hands-On Experience</h2>
+    <p class="sub">Independent Practice &amp; Labs</p>
+    <ul>
+      <li>Completed multiple TryHackMe rooms and machines, gaining experience across reconnaissance, enumeration, vulnerability discovery, and basic privilege escalation.</li>
+      <li>Practised real-world web application security testing through PortSwigger Web Security Academy labs covering SQL Injection, XSS, authentication vulnerabilities, and access control weaknesses.</li>
+      <li>Applied tools including Nmap and Burp Suite in controlled lab environments to simulate attacker methodologies and develop defensive awareness.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Training</h2>
+    <p class="line"><b>Cybersecurity Trainee</b><span class="sep">|</span><span class="org">Open Tekware</span><span class="sep">|</span><span class="date">July – August 2026</span></p>
+    <ul>
+      <li>Studied enterprise data protection, including Data Loss Prevention (DLP) and how it prevents unauthorized data transfers and data leakage.</li>
+      <li>Explored Data Security Posture Management (DSPM) and how organizations identify and manage sensitive data risks.</li>
+      <li>Learned the fundamentals of Microsoft Active Directory (AD) and LDAP.</li>
+      <li>Prepared and delivered a presentation on DLP and DSPM.</li>
+    </ul>
+    <p class="line" style="margin-top:8px"><b>Full Stack .NET Trainee</b><span class="sep">|</span><span class="org">DEPI (Digital Egypt Pioneers Initiative)</span><span class="sep">|</span><span class="date">2024</span></p>
+    <ul>
+      <li>Completed structured training covering .NET development fundamentals, strengthening understanding of secure software development principles and application architecture.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Certifications</h2>
+    <p class="line"><b>Cisco CCNA</b> — Cisco Networking Academy</p>
+  </section>
+
+  <section>
+    <h2>Core Competencies</h2>
+    <p class="comp"><span>Problem Solving</span><i>•</i><span>Analytical Thinking</span><i>•</i><span>Attention to Detail</span><i>•</i><span>Teamwork</span><i>•</i><span>Communication</span><i>•</i><span>Fast Learning</span></p>
+  </section>
+</main>
+
+</body>
+</html>
